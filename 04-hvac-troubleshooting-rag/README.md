@@ -202,7 +202,7 @@ Correctness includes all 12 answerable cases, counting incorrect abstentions as 
 
 ### Reproduce the evaluation
 
-Run from the repository root. Use fresh output filenames if a report already exists.
+Run from the project directory. Use fresh output filenames if a report already exists.
 
 ```powershell
 python -m eval.run_eval --top-k 3 --output eval/results_k3.json
